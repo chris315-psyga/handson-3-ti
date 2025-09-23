@@ -85,9 +85,13 @@ public class MathOperationPractice {
         int f = (c * 9/5) + 32;
         double fahrenheit = (double) f;
 
-
         // - Hitung berapa minggu penuh dalam 50 hari dan berapa hari sisanya
-
+        int totalHari = 50;
+        int jumlahHariPerMinggu = 7;
+        int totalMinggu = totalHari / jumlahHariPerMinggu;
+        int sisaHari = totalHari % jumlahHariPerMinggu;
+        System.out.println("jumlah minggu penuh dalam 50 hari adalah " + totalMinggu);
+        System.out.println("sisa hari nya adalah " + sisaHari);
 
         // - Print semua kalkulasi dengan label dan format yang sesuai
         System.out.println("Luas persegi panjang = " + luasPersegiPanjang);
@@ -108,6 +112,10 @@ public class MathOperationPractice {
         // - Hitung bunga majemuk menggunakan rumus sederhana: jumlah = pokok * (1 + suku_bunga) ^ waktu
         // Gunakan Math.pow() untuk perpangkatan
         // pokok = 1000, suku_bunga = 0.05 (5%), waktu = 3 tahun
+        int pokok = 1000;
+        float suku_bunga = 0.05f;
+        int waktu1 = 3;
+        double jumlah = pokok * Math.pow((1 + suku_bunga),waktu1);
 
         // - Hitung rata-rata dari lima nilai ujian: 85, 92, 78, 96, 88
         int nilaiUjian1 = 85;
@@ -118,5 +126,8 @@ public class MathOperationPractice {
         double ratarata = (nilaiUjian1 + nilaiUjian2 + nilaiUjian3 + nilaiUjian4 + nilaiUjian5)/5;
 
         // - Print semua hasil dengan format yang proper (pertimbangkan menggunakan String.format())
+        System.out.println(String.format("Jarak yang ditempuh = ", jarak));
+        System.out.println(String.format("Jumlah setelah bunga majemuk = ", jumlah));
+        System.out.println(String.format("Rata-rata nilai ujian dari lima nilai adalah ", ratarata));
     }
 }
